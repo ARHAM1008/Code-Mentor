@@ -1,0 +1,419 @@
+# CodeMentor – Business Model
+
+**Project Name:** CodeMentor – AI System Design Interview Platform
+
+**Business Model Version:** 1.0
+
+---
+
+# 1. Executive Summary
+
+CodeMentor is an AI-powered platform that helps students and software engineers practice system design interviews. It simulates a Senior Software Engineer by evaluating architecture decisions, asking follow-up questions, explaining trade-offs, and providing detailed feedback.
+
+The platform targets engineering students, placement aspirants, software professionals, colleges, and training institutes.
+
+---
+
+# 2. Business Problem
+
+### Current Problems
+
+* Students lack access to experienced system design mentors.
+* Mock interviews are expensive.
+* Existing AI tools often reveal complete answers instead of encouraging problem-solving.
+* Colleges have limited resources for personalized system design training.
+
+### Solution
+
+CodeMentor provides an interactive AI mentor that conducts realistic system design interviews, evaluates user decisions, and delivers structured feedback and progress tracking.
+
+---
+
+# 3. Value Proposition
+
+### For Students
+
+* Practice system design anytime.
+* Receive instant AI feedback.
+* Learn architectural trade-offs.
+* Build interview confidence.
+* Track performance over time.
+
+### For Colleges
+
+* AI-powered learning platform.
+* Supports practical training.
+* Reduces dependency on external mentors.
+* Enables progress monitoring.
+
+### For Companies
+
+* Internal engineering training.
+* System design assessment.
+* Technical interview preparation.
+
+---
+
+# 4. Target Customers
+
+### Primary Audience
+
+* Computer Science Students
+* Engineering Students
+* Placement Aspirants
+* Fresh Graduates
+
+### Secondary Audience
+
+* Software Developers
+* Tech Professionals
+* Coding Bootcamps
+* Online Learning Platforms
+
+### Enterprise Audience
+
+* Colleges
+* Universities
+* Training Institutes
+* IT Companies
+* HR & Recruitment Teams
+
+---
+
+# 5. Revenue Model
+
+## Freemium Plan (Free)
+
+* Limited interview challenges
+* Basic AI feedback
+* Limited interview history
+* Basic dashboard
+
+**Price:** Free
+
+---
+
+## Premium Plan
+
+Includes:
+
+* Unlimited interview sessions
+* Advanced AI mentor
+* Detailed scoring
+* Personalized learning roadmap
+* Interview analytics
+* Progress tracking
+* Priority AI responses
+
+**Suggested Price:** ₹499–₹999 per month
+
+---
+
+## College Subscription
+
+Features:
+
+* Multi-user management
+* Student analytics dashboard
+* Faculty access
+* Batch performance reports
+* Admin panel
+* Institution branding
+
+**Suggested Price:** ₹20,000–₹50,000 per year
+
+---
+
+## Enterprise Plan
+
+For software companies:
+
+* Employee assessment
+* Internal interview practice
+* Hiring evaluation
+* Technical reports
+* Team analytics
+
+**Custom Pricing**
+
+---
+
+# 6. Revenue Streams
+
+* Monthly Premium Subscription
+* Annual Subscription
+* College Licensing
+* Enterprise Contracts
+* Certification Fees
+* Sponsored Challenges
+* API Licensing (Future)
+* White-label Platform (Future)
+
+---
+
+# 7. Cost Structure
+
+### Development Costs
+
+* Frontend Development
+* Backend Development
+* AI Integration
+* UI/UX Design
+* Testing
+* Documentation
+
+### Infrastructure Costs
+
+* Vercel Hosting
+* Render Hosting
+* Supabase PostgreSQL
+* OpenAI API Usage
+* Domain Name
+* Email Services
+
+### Marketing Costs
+
+* Social Media Campaigns
+* Student Ambassador Program
+* College Workshops
+* Digital Advertising
+
+---
+
+# 8. Key Features
+
+* AI System Design Interviews
+* Architecture Evaluation
+* AI Follow-up Questions
+* Challenge Library
+* Performance Analytics
+* Radar Score Charts
+* Interview History
+* Leaderboards
+* Admin Dashboard
+
+---
+
+# 9. Competitive Advantage
+
+| Feature                 | CodeMentor | Traditional Courses | Generic AI Chatbots |
+| ----------------------- | ---------- | ------------------- | ------------------- |
+| Interactive Interview   | ✓          | ✗                   | Limited             |
+| Follow-up Questioning   | ✓          | ✗                   | Limited             |
+| Architecture Evaluation | ✓          | ✗                   | Partial             |
+| AI Scoring              | ✓          | ✗                   | ✗                   |
+| Progress Tracking       | ✓          | Partial             | ✗                   |
+| Challenge Library       | ✓          | Partial             | ✗                   |
+| Analytics Dashboard     | ✓          | ✗                   | ✗                   |
+
+---
+
+# 10. Customer Acquisition Strategy
+
+### Digital Marketing
+
+* LinkedIn content
+* YouTube tutorials
+* Technical blogs
+* Instagram reels
+* X (Twitter) posts
+
+### Educational Partnerships
+
+* Colleges
+* Universities
+* Coding clubs
+* Hackathons
+* Bootcamps
+
+### Referral Program
+
+* Invite friends
+* Earn premium days
+* Campus ambassadors
+
+---
+
+# 11. Customer Journey
+
+1. Visit Landing Page
+2. Register an Account
+3. Explore Challenge Library
+4. Attempt a System Design Interview
+5. Receive AI Feedback
+6. Improve Through Practice
+7. Upgrade to Premium for Advanced Features
+
+---
+
+# 12. Key Resources
+
+* AI Model Integration
+* Web Platform
+* Challenge Database
+* Analytics Engine
+* User Community
+* Engineering Team
+
+---
+
+# 13. Key Partners
+
+* OpenAI (AI Services)
+* Supabase (Database)
+* Vercel (Frontend Hosting)
+* Render (Backend Hosting)
+* Colleges & Universities
+* Coding Communities
+
+---
+
+# 14. Risk Analysis
+
+| Risk                   | Mitigation                                              |
+| ---------------------- | ------------------------------------------------------- |
+| High AI API costs      | Cache responses, optimize prompts                       |
+| Competition            | Focus on interview simulation and personalized feedback |
+| Low user retention     | Gamification, streaks, leaderboards                     |
+| Infrastructure scaling | Use cloud-based managed services                        |
+| Data privacy           | JWT authentication, encrypted passwords, secure APIs    |
+
+---
+
+# 15. Growth Roadmap
+
+### Phase 1
+
+* Launch MVP
+* User Authentication
+* Core AI Interview Module
+
+### Phase 2
+
+* Analytics Dashboard
+* Challenge Expansion
+* Performance Tracking
+
+### Phase 3
+
+* College Partnerships
+* Premium Subscription
+* Leaderboards
+
+### Phase 4
+
+* Enterprise Platform
+* AI Voice Interviews
+* Collaborative Team Interviews
+
+---
+
+# 16. SWOT Analysis
+
+### Strengths
+
+* AI-powered interview simulation
+* Personalized feedback
+* Modern user experience
+* Scalable architecture
+
+### Weaknesses
+
+* Dependence on AI API costs
+* Initial challenge content creation
+* Internet connectivity required
+
+### Opportunities
+
+* Growing demand for interview preparation
+* Expansion into corporate training
+* Partnerships with educational institutions
+* International user base
+
+### Threats
+
+* New competitors
+* Changes in AI API pricing
+* Rapid technological changes
+
+---
+
+# 17. Business Model Canvas
+
+## Customer Segments
+
+* Engineering Students
+* Software Developers
+* Colleges
+* Training Institutes
+* IT Companies
+
+## Value Proposition
+
+* AI-powered System Design Mentor
+* Realistic interview simulation
+* Instant architecture feedback
+* Progress analytics
+
+## Channels
+
+* Website
+* Social Media
+* College Partnerships
+* Coding Communities
+
+## Customer Relationships
+
+* Self-service platform
+* AI mentor guidance
+* Email support
+* Community engagement
+
+## Revenue Streams
+
+* Freemium subscriptions
+* Premium plans
+* College licensing
+* Enterprise solutions
+
+## Key Resources
+
+* AI infrastructure
+* Development team
+* Cloud hosting
+* Challenge repository
+
+## Key Activities
+
+* AI prompt engineering
+* Platform development
+* User support
+* Content updates
+
+## Key Partners
+
+* OpenAI
+* Vercel
+* Render
+* Supabase
+* Educational institutions
+
+## Cost Structure
+
+* AI API usage
+* Cloud hosting
+* Development
+* Marketing
+* Maintenance
+
+---
+
+# 18. Vision Statement
+
+**To become the leading AI-powered platform for mastering system design interviews by providing accessible, interactive, and industry-relevant mentorship for learners worldwide.**
+
+---
+
+# 19. Mission Statement
+
+**Empower every aspiring software engineer with personalized AI-driven system design coaching, enabling them to confidently succeed in technical interviews and build scalable software systems.**

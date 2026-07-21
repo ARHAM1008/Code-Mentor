@@ -1,0 +1,528 @@
+# CodeMentor – Project Flow Document
+
+## Version 1.0
+
+---
+
+# 1. Overall Application Flow
+
+```text
+Start
+   │
+   ▼
+Landing Page
+   │
+   ▼
+Register / Login
+   │
+   ▼
+JWT Authentication
+   │
+   ▼
+Dashboard
+   │
+   ▼
+Browse System Design Challenges
+   │
+   ▼
+Select Challenge
+   │
+   ▼
+Read Requirements & Constraints
+   │
+   ▼
+Fill Architecture Submission Form
+   │
+   ▼
+Submit Design
+   │
+   ▼
+Backend Validation
+   │
+   ▼
+AI Mentor Evaluation
+   │
+   ▼
+AI Generates:
+   • Feedback
+   • Trade-offs
+   • Follow-up Questions
+   • Scores
+   │
+   ▼
+Results Dashboard
+   │
+   ▼
+Student Answers Follow-up Questions (Optional)
+   │
+   ▼
+Updated AI Feedback
+   │
+   ▼
+Save Session to Database
+   │
+   ▼
+Interview History & Progress Analytics
+   │
+   ▼
+Logout
+```
+
+---
+
+# 2. User Journey
+
+### Step 1 – Landing Page
+
+* View Hero Section
+* Learn Features
+* View Testimonials
+* Explore FAQs
+* Click "Start Interview"
+
+↓
+
+### Step 2 – Authentication
+
+* Register
+* Login
+* Forgot Password
+* Reset Password
+
+↓
+
+### Step 3 – Dashboard
+
+Displays:
+
+* Total Interviews
+* Average Score
+* Current Level
+* Analytics
+* Recommended Challenges
+* Recent Activity
+
+↓
+
+### Step 4 – Challenge Library
+
+User selects:
+
+* WhatsApp
+* Netflix
+* Uber
+* Amazon
+* Instagram
+* YouTube
+* Twitter/X
+* Google Drive
+* Food Delivery
+
+↓
+
+### Step 5 – Challenge Details
+
+Displays:
+
+* Functional Requirements
+* Non-functional Requirements
+* Scale
+* Constraints
+* Difficulty
+
+↓
+
+### Step 6 – Architecture Submission
+
+Student chooses:
+
+* Database
+* Cache
+* Authentication
+* Communication Protocol
+* Architecture Style
+* Message Queue
+* Monitoring
+* Storage
+
+Student also writes:
+
+* Architecture Explanation
+* API Design
+* Scaling Strategy
+* Failure Handling
+* Security Approach
+
+↓
+
+### Step 7 – Submit Design
+
+Frontend validates form.
+
+↓
+
+FastAPI receives request.
+
+↓
+
+Stores Interview Session.
+
+↓
+
+Calls AI Service.
+
+↓
+
+### Step 8 – AI Mentor
+
+AI analyses:
+
+* Architecture
+* Database Selection
+* Scalability
+* Security
+* Availability
+* Cost
+* Caching
+* APIs
+
+AI responds with:
+
+* Mistakes
+* Trade-offs
+* Suggestions
+* Strengths
+* Weaknesses
+* Follow-up Questions
+
+↓
+
+### Step 9 – AI Scoring
+
+Generate:
+
+* Architecture Score
+* Database Score
+* Security Score
+* Scalability Score
+* Availability Score
+* API Score
+* Overall Score
+
+↓
+
+Generate Radar Chart Data.
+
+↓
+
+### Step 10 – Results Page
+
+Display:
+
+* Overall Score
+* Radar Chart
+* Strengths
+* Weaknesses
+* Suggestions
+* AI Feedback
+* Follow-up Questions
+
+↓
+
+### Step 11 – Interview History
+
+Student can:
+
+* View Previous Interviews
+* Compare Scores
+* Track Improvements
+* Open Feedback
+* Continue Practice
+
+↓
+
+Logout
+
+---
+
+# 3. Backend Processing Flow
+
+```text
+Client Request
+      │
+      ▼
+FastAPI Router
+      │
+      ▼
+Authentication Middleware
+      │
+      ▼
+Validation (Pydantic)
+      │
+      ▼
+Interview Service
+      │
+      ▼
+Prompt Builder
+      │
+      ▼
+OpenAI GPT API
+      │
+      ▼
+AI Response Parser
+      │
+      ▼
+Score Generator
+      │
+      ▼
+Store Results
+      │
+      ▼
+Return Response
+```
+
+---
+
+# 4. AI Evaluation Flow
+
+```text
+Interview Submission
+        │
+        ▼
+Collect User Choices
+        │
+        ▼
+Build Prompt
+        │
+        ▼
+OpenAI GPT
+        │
+        ▼
+Evaluate
+
+Database
+
+Architecture
+
+Security
+
+Scaling
+
+Caching
+
+Failure Recovery
+
+Consistency
+
+Availability
+
+Cost
+
+API Design
+
+        │
+        ▼
+Generate Feedback
+        │
+        ▼
+Generate Scores
+        │
+        ▼
+Generate Follow-up Questions
+        │
+        ▼
+Save Feedback
+```
+
+---
+
+# 5. Database Flow
+
+```text
+User Registers
+       │
+       ▼
+Users Table
+
+──────────────
+
+User Starts Interview
+       │
+       ▼
+InterviewSessions
+
+──────────────
+
+User Answers
+       │
+       ▼
+InterviewAnswers
+
+──────────────
+
+AI Evaluation
+       │
+       ▼
+Scores
+
+──────────────
+
+AI Feedback
+
+──────────────
+
+Dashboard Reads Data
+```
+
+---
+
+# 6. Admin Flow
+
+```text
+Admin Login
+      │
+      ▼
+Dashboard
+      │
+      ▼
+Manage Users
+      │
+      ▼
+Manage Challenges
+      │
+      ▼
+View Analytics
+      │
+      ▼
+Leaderboard
+      │
+      ▼
+AI Usage Statistics
+      │
+      ▼
+Logout
+```
+
+---
+
+# 7. Deployment Flow
+
+```text
+Developer
+      │
+      ▼
+GitHub Repository
+      │
+      ├──────────────► Vercel
+      │                    │
+      │                    ▼
+      │              Next.js Frontend
+      │
+      ├──────────────► Render
+      │                    │
+      │                    ▼
+      │              FastAPI Backend
+      │
+      └──────────────► Supabase
+                           │
+                           ▼
+                     PostgreSQL Database
+```
+
+---
+
+# 8. Complete End-to-End Flow
+
+```text
+User
+ │
+ ▼
+Landing Page
+ │
+ ▼
+Register/Login
+ │
+ ▼
+Dashboard
+ │
+ ▼
+Choose Challenge
+ │
+ ▼
+Architecture Submission
+ │
+ ▼
+FastAPI Backend
+ │
+ ▼
+Validation
+ │
+ ▼
+OpenAI GPT Evaluation
+ │
+ ▼
+AI Feedback + Scores
+ │
+ ▼
+Store in PostgreSQL
+ │
+ ▼
+Analytics Dashboard
+ │
+ ▼
+Interview History
+ │
+ ▼
+Continuous Learning
+```
+
+---
+
+# 9. Development Flow (Recommended Order)
+
+### Phase 1 – Project Setup
+
+* Initialize Next.js & FastAPI
+* Configure PostgreSQL
+* Create folder structure
+* Set up GitHub repository
+
+### Phase 2 – Authentication
+
+* User registration
+* Login
+* JWT authentication
+* Password reset
+
+### Phase 3 – Core Features
+
+* Dashboard
+* Challenge library
+* Interview submission form
+
+### Phase 4 – AI Integration
+
+* Prompt builder
+* OpenAI API integration
+* Feedback generation
+* Scoring engine
+
+### Phase 5 – Analytics
+
+* Radar chart
+* Progress tracking
+* Interview history
+
+### Phase 6 – Admin Panel
+
+* User management
+* Challenge CRUD
+* Analytics
+* Leaderboard
+
+### Phase 7 – Finalization
+
+* Testing
+* Documentation
+* Deployment to Vercel, Render, and Supabase
+* Project report and presentation
